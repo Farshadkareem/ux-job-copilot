@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Junior Product Designer",
+    "company": "FinFlow Demo",
+    "location": "Kochi, Kerala",
+    "min_experience_years": 1,
+    "salary": "₹25,000/month",
+    "url": "https://example.com/jobs/1",
+    "description": "Looking for a junior designer skilled in Figma, design systems, and B2B SaaS dashboards."
+  },
+  {
+    "id": 2,
+    "title": "WordPress UI Designer",
+    "company": "QuickSite Demo",
+    "location": "Remote",
+    "min_experience_years": 2,
+    "salary": "Unpaid",
+    "url": "https://example.com/jobs/2",
+    "description": "Need 2+ years of WordPress experience. Unpaid internship."
+  }
+]

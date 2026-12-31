@@ -1,0 +1,29 @@
+NAME: Alex Demo
+ROLE: Junior UI/UX Designer
+EMAIL: alex.demo@example.com
+PHONE: +91 00000 00000
+PORTFOLIO: https://example.com
+LINKEDIN: https://www.linkedin.com/in/example-demo/
+LOCATION: Kochi, Kerala (Open to Remote)
+
+SUMMARY:
+Junior UI/UX Designer with ~1 year of experience designing web interfaces, mobile apps, and B2B dashboards using Figma and Framer.
+
+EXPERIENCE:
+- UI/UX Intern | Demo Studio (2025 - 2026)
+  * Improved dashboard usability and built reusable Figma component libraries.
+  * Collaborated with developers to ship responsive web and mobile flows.
+
+PROJECTS:
+- FleetTrack Dashboard (B2B SaaS)
+  * Redesigned monitoring dashboard for daily trip tracking and scheduling.
+
+SKILLS & TOOLS:
+- UX/UI: User Research, Wireframing, Prototyping, Design Systems, Responsive Web & Mobile
+- Tools: Figma, FigJam, Framer, Adobe Illustrator, Adobe Photoshop
+- Technical: HTML5, CSS, JavaScript
+- Languages: English
+
+CONSTRAINTS / DO NOT CLAIM:
+- ~1 year experience (do not claim 2+ years).
+- No WordPress experience.

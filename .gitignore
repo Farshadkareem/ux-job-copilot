@@ -1,0 +1,17 @@
+# Private user data (never upload to GitHub)
+master_cv.txt
+preferences.json
+jobs.json
+outputs/
+tracker.csv
+
+# Google / Gmail API secrets (for later upgrade)
+credentials.json
+token.json
+.env
+
+# Python environment & cache
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
